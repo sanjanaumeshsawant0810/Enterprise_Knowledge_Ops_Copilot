@@ -1,0 +1,4 @@
+question,expected_answer_summary,expected_source,question_type
+How do I reset my account password?,Use the forgot-password flow from the sign-in page.,sample_support_policy.md,process
+Can support send me my current password?,Support must not disclose existing passwords.,sample_support_policy.md,policy
+

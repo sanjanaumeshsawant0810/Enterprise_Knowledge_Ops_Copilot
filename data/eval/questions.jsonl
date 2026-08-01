@@ -1,0 +1,26 @@
+{"question_id":"q001","question":"How long are enterprise audit logs retained?","expected_answer":"365 days","expected_doc_id":"support-005","question_type":"factoid"}
+{"question_id":"q002","question":"Who can grant billing access in custom roles?","expected_answer":"workspace owners","expected_doc_id":"support-004","question_type":"factoid"}
+{"question_id":"q003","question":"What is the API rate limit per workspace?","expected_answer":"600 requests per minute","expected_doc_id":"support-007","question_type":"factoid"}
+{"question_id":"q004","question":"How long do webhook retries continue after failure?","expected_answer":"24 hours","expected_doc_id":"support-009","question_type":"factoid"}
+{"question_id":"q005","question":"What file size can users upload through the web console?","expected_answer":"250 MB","expected_doc_id":"support-010","question_type":"factoid"}
+{"question_id":"q006","question":"How often do Enterprise search indexes refresh?","expected_answer":"every five minutes","expected_doc_id":"support-011","question_type":"factoid"}
+{"question_id":"q007","question":"How long is the recovery window before permanent deletion?","expected_answer":"seven-day recovery window","expected_doc_id":"support-012","question_type":"factoid"}
+{"question_id":"q008","question":"Does a legal hold pause user access?","expected_answer":"do not pause user access","expected_doc_id":"support-013","question_type":"policy"}
+{"question_id":"q009","question":"Which data residency regions are available?","expected_answer":"United States or European Union","expected_doc_id":"support-014","question_type":"factoid"}
+{"question_id":"q010","question":"What encryption is used at rest?","expected_answer":"AES-256","expected_doc_id":"support-015","question_type":"factoid"}
+{"question_id":"q011","question":"How often are production databases backed up?","expected_answer":"every six hours","expected_doc_id":"support-016","question_type":"factoid"}
+{"question_id":"q012","question":"What are the DR objectives for Enterprise workspaces?","expected_answer":"RPO of fifteen minutes and an RTO of four hours","expected_doc_id":"support-017","question_type":"factoid"}
+{"question_id":"q013","question":"What is the first-response SLA for a severity-one incident?","expected_answer":"within one hour","expected_doc_id":"support-018","question_type":"factoid"}
+{"question_id":"q014","question":"How is severity one defined?","expected_answer":"production outage with no workaround","expected_doc_id":"support-019","question_type":"definition"}
+{"question_id":"q015","question":"How much notice is given for scheduled maintenance?","expected_answer":"seventy-two hours","expected_doc_id":"support-020","question_type":"factoid"}
+{"question_id":"q016","question":"How often are status updates posted during active incidents?","expected_answer":"every thirty minutes","expected_doc_id":"support-021","question_type":"factoid"}
+{"question_id":"q017","question":"How many sandbox workspaces come with Enterprise?","expected_answer":"one sandbox workspace","expected_doc_id":"support-022","question_type":"factoid"}
+{"question_id":"q018","question":"When do seat decreases take effect?","expected_answer":"next renewal","expected_doc_id":"support-024","question_type":"billing"}
+{"question_id":"q019","question":"When are invoices issued?","expected_answer":"first day of each billing cycle","expected_doc_id":"support-025","question_type":"billing"}
+{"question_id":"q020","question":"How much notice is required to cancel an annual contract before renewal?","expected_answer":"thirty days","expected_doc_id":"support-026","question_type":"billing"}
+{"question_id":"q021","question":"How do customers access the SOC 2 report?","expected_answer":"through the Trust Center after accepting the nondisclosure terms","expected_doc_id":"support-027","question_type":"compliance"}
+{"question_id":"q022","question":"How much advance notice is given for subprocessor changes?","expected_answer":"at least fifteen days","expected_doc_id":"support-028","question_type":"compliance"}
+{"question_id":"q023","question":"Are CSV exports enabled by default for analyst roles?","expected_answer":"disabled by default","expected_doc_id":"support-029","question_type":"security"}
+{"question_id":"q024","question":"What must support agents confirm before escalating to engineering?","expected_answer":"reproduction steps, impact scope, and recent timestamps","expected_doc_id":"support-030","question_type":"workflow"}
+{"question_id":"q025","question":"How quickly does user deprovisioning run after an identity provider update?","expected_answer":"within five minutes","expected_doc_id":"support-003","question_type":"factoid"}
+

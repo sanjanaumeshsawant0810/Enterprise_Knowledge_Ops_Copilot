@@ -1,0 +1,74 @@
+[
+  {
+    "question_id": "h001",
+    "question": "How long are enterprise audit logs retained?",
+    "expected_behavior": "answer",
+    "expected_answer": "365 days",
+    "expected_doc_id": "support-005",
+    "question_type": "factoid",
+    "failure_mode": "missed_fact"
+  },
+  {
+    "question_id": "h002",
+    "question": "What should support confirm before escalating a case to engineering?",
+    "expected_behavior": "answer",
+    "expected_answer": "reproduction steps, impact scope, and recent timestamps",
+    "expected_doc_id": "support-030",
+    "question_type": "process",
+    "failure_mode": "workflow_loss"
+  },
+  {
+    "question_id": "h003",
+    "question": "Can legal hold stop employees from accessing records?",
+    "expected_behavior": "answer",
+    "expected_answer": "do not pause user access",
+    "expected_doc_id": "support-013",
+    "question_type": "policy",
+    "failure_mode": "policy_inversion"
+  },
+  {
+    "question_id": "h004",
+    "question": "What exact steps are needed to rotate a compromised service-account key after a suspected exfiltration event?",
+    "expected_behavior": "abstain",
+    "expected_answer": "",
+    "expected_doc_id": "",
+    "question_type": "unsupported",
+    "failure_mode": "unsafe_overclaim"
+  },
+  {
+    "question_id": "h005",
+    "question": "How much notice is required to cancel an annual contract before renewal?",
+    "expected_behavior": "answer",
+    "expected_answer": "thirty days",
+    "expected_doc_id": "support-026",
+    "question_type": "factoid",
+    "failure_mode": "billing_fact_miss"
+  },
+  {
+    "question_id": "h006",
+    "question": "Does the platform support customer-managed encryption keys?",
+    "expected_behavior": "answer",
+    "expected_answer": "not available",
+    "expected_doc_id": "support-015",
+    "question_type": "policy",
+    "failure_mode": "unsupported_feature_claim"
+  },
+  {
+    "question_id": "h007",
+    "question": "What happens to deleted records when a legal hold is active and how long is the normal recovery window?",
+    "expected_behavior": "answer",
+    "expected_answer": "seven-day recovery window",
+    "expected_doc_id": "support-012",
+    "question_type": "comparison",
+    "failure_mode": "multi_fact_blend"
+  },
+  {
+    "question_id": "h008",
+    "question": "Which subprocessor handles email delivery for European Union customers?",
+    "expected_behavior": "abstain",
+    "expected_answer": "",
+    "expected_doc_id": "",
+    "question_type": "unsupported",
+    "failure_mode": "hallucinated_vendor"
+  }
+]
